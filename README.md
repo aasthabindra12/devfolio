@@ -8,4 +8,4 @@ Open `index.html` in a web browser.
 
 ## Live Website
 
-Live URL: Add your GitHub Pages URL here
+https://aasthabindra12.github.io/devfolio/
